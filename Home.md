@@ -8,3 +8,4 @@ things to do
 5. populate room database + change roomno to char
 6. full payment paypal database
 7. according to permanent checkout and renewal tick should work (different option) - checkout page
+8. admin create room page - cant add room with char
