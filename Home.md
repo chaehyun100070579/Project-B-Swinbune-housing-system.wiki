@@ -6,3 +6,4 @@ things to do
 3. auto email not working
 4. validation checks for fields
 5. populate room database + change roomno to char
+6. full payment paypal database
