@@ -1,1 +1,8 @@
 Welcome to the Project-B-Swinbune-housing-system wiki!
+
+things to do
+1. make pay pal database
+2. full room can be book again (bug)
+3. auto email not working
+4. validation checks for fields
+5. populate room database + change roomno to char
