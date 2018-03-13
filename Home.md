@@ -3,7 +3,7 @@ Welcome to the Project-B-Swinbune-housing-system wiki!
 things to do
 1. make pay pal database
 4. validation checks for fields
-5. populate room database + change roomno to char
+5. populate room database + (fixed)change roomno to char
 6. full payment paypal database
 7. according to permanent checkout and renewal tick should work (different option) - checkout page
 
