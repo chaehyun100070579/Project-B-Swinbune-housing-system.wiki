@@ -10,13 +10,17 @@ things to do
 2. full room can be book again (bug) (fixed - hide span if room full)
 3. auto email not working (fixed - set check ssl to false)
 8. admin create room page - cant add room with char (fixed - bind parameter with string)
+Admin page
+make edit for students room details and student information - done
+side bar combine - student - done
+fix view student profile - done
 
 ----------------------------------------------------------------------------------------------------
-Admin page
-make edit for students room details and student information
-side bar combine - student
-fix view student profile
+waiting list for student if room full
 
+check in check out form shouldn't show again
+
+student cannot check in out same day
 
 
 
